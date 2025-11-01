@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    background-color: #111;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/*------------------------- Header -----------------------------*/
+.header {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    background: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-img {
+    height: 60px;
+}
+
+.logo-text {
+    height: 40px;
+    margin-left: 10px;
+}
+
+.home-menu {
+    display: flex;
+    gap: 2rem;
+    margin-left: auto;
+}
+
+.home-menu-item {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.home-menu-item:hover {
+    color: #d4af37;
+}
+
+/*--------------------------- Hero Section ----------------------*/
+.main-page {
+    height: 100vh;
+    background: url('imagesfolder/images/restaurant-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.main-page-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 3rem;
+    border-radius: 12px;
+}
+
+.main-page-title {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+.main-page-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    color: #ddd;
+}
+
+.main-page-button {
+    background: #d4af37;
+    color: #111;
+    padding: 0.75rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.main-page-button:hover {
+    background: #b5942e;
+}
+
+/*---------------------- About Section ----------------*/
+.about {
+    padding: 5rem 10%;
+    text-align: center;
+    background: #1a1a1a;
+}
+
+.about h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #d4af37;
+}
+
+.about p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #eee;
+}
+
+/*----------------------- Footer -------------------------*/
+.footer {
+    background: #000;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+/*-------------------------- Menu Pages ---------------------*/
+.menu-page {
+    padding: 8rem 10% 5rem;
+    background: #1a1a1a;
+    text-align: center;
+}
+
+.menu-page h1 {
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-bottom: 1rem;
+}
+
+.menu-intro {
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-bottom: 3rem;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.menu-item {
+    background: #111;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item h3 {
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.menu-item p {
+    color: #bbb;
+    margin-bottom: 1rem;
+}
+
+.price {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/*------------ Button Style ------------*/
+.order-btn, .back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #c0392b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.order-btn:hover, .back-btn:hover {
+    background-color: #a93226; 
+}
+
+.order-button, .back-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #d4af37;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.order-button:hover, .back-button:hover {
+    background-color: #b5942e; 
+}
+
+/* ---------------- THANK YOU PAGE ONLY ---------------- */
+.thankyou-page {
+    font-family: Arial, sans-serif;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.thankyou-page .thankyou-container {
+    text-align: center;
+    background: #d4af37;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.thankyou-page .thankyou-container h1 {
+    color: whitesmoke;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.thankyou-page .thankyou-container p {
+    font-size: 1.2rem;
+    margin: 15px 0 25px;
+}
+
+.thankyou-page .back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #111;
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.thankyou-page .back-btn:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+/* ---------------- MENU PAGE ONLY ---------------- */
+.menu-title-page h1 {
+    font-family: 'Georgia', serif;
+    color: #d4af37;
+}
+
+.menu-subtitle-page p {
+    padding-top: inherit;
+}
+
+/*---------------- Each menu item ----------------*/
+.body-menu-page .menu-item-page {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1a1a;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #f5f5f5;
+    border: 1px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+
+.body-menu-page .menu-item-page:hover {
+    border-color: #d4af37;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+    transform: translateY(-3px);
+}
+
+/*---------------- Text inside menu item ----------------*/
+.body-menu-page .menu-text-page {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #f5f5f5;
+    position: relative;
+}
+
+.body-menu-page .menu-item-page:hover .menu-text-page {
+    color: #d4af37;
+}
+
+/*---------------- Underline effect on hover ----------------*/
+.body-menu-page .menu-text-page::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #d4af37;
+    transition: width 0.3s ease-in-out;
+}
+
+.body-menu-page .menu-item-page:hover .menu-text-page::after {
+    width: 100%;
+}
+
+/*---------------- Images ----------------*/
+.body-menu-page .menu-img-page {
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-left: 3rem;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.body-menu-page .menu-item-page:hover .menu-img-page {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.7);
+    transform: scale(1.05);
+}
+
+/*---------------- Footer ----------------*/
+.body-menu-page .footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    background-color: #000;
+    color: #777;
+    margin-top: 3rem;
+    border-top: 1px solid #333;
+}
+
+.body-menu-page .footer p {
+    margin: 0;
+}
